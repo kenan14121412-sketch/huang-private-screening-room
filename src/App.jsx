@@ -21,8 +21,7 @@ const RESUME_DATA = {
   email: '2501210927@stu.pku.edu.cn',
   phone: '15389089498',
   wechatQr: '',
-  focus: '模型策略产品经理实习生 · 情感智能方向',
-  availability: '2028 届 · 可立即到岗 · 可实习 6 个月',
+  graduation: '2028 届',
   statement: [
     '第一次认真思考“人能否与 AI 建立真实的情感连接”，是在看完电影《Her》之后。打动我的是她在对话里恰到好处的停顿、会犹豫、会追问，甚至在彼此靠近的过程中拥有自己的生长轨迹。能接住人微妙心绪、有分寸也有温度才是机器真正让人产生信赖与依恋的原因。在实习中，我也会看到用户并不喜欢永远顺从的“情绪满足机器”。作为北京大学中国当代文学在读硕士，我长期始终着迷于人与人之间那些藏在潜台词、留白与语气里的瞬间。',
     '后来深度体验猫箱、Zeta 等产品时，这种感受变得愈发具体。在猫箱里，声音与即时回应带来很轻盈的陪伴感，深夜随口说一句近况就能得到回应，让人短暂卸下防备；在 Zeta 里，高自由度的剧情共创与角色张力则让我看到，当对话拥有“故事感”时，情感连接会被成倍放大。但也正是在一次次长达数百轮的聊天中，我清楚地感受到当下模型最容易让人“出戏”的瞬间：角色突然忘了几天前说好的约定，在用户只想被安静听完时急着给建议，或者在情绪高潮处越界替用户做决定。那些微微失真的缝隙提醒我，情感智能的上限，其实藏在对人性幽微之处的精准体察里。',
@@ -356,8 +355,7 @@ function Resume({copy,print,contact,read}) {
     <header className="resume-head">
       <div>
         <h1>{D.name}</h1>
-        <p className="career-focus">{D.focus}</p>
-        <p className="availability">{D.availability}</p>
+        <p className="availability">{D.graduation}</p>
         <div className="resume-contacts">
           <a href={'mailto:'+D.email}>{D.email}</a><a href={'tel:'+D.phone}>{D.phone}</a>
         </div>
@@ -503,7 +501,7 @@ function ProjectDetails({project,reel,change,close}) {
 }
 
 function TicketBody({serial,print}) {
-  return <div className="vip-ticket"><div className="ticket-main"><Ticket size={29}/><p className="eyebrow">PRIVATE SCREENING · VIP</p><h2>私人放映室</h2><p className="ticket-name">{D.name}</p><p>{D.education[0][1]} · {D.education[0][2]}</p><p>{D.focus}</p><p>{D.email}</p><button className="ink-button" onClick={()=>print('ticket')}><Printer size={16}/>打印 / 导出 PDF</button></div><div className="ticket-stub"><span>观影编号</span><strong>{serial}</strong><i/></div></div>
+  return <div className="vip-ticket"><div className="ticket-main"><Ticket size={29}/><p className="eyebrow">PRIVATE SCREENING · VIP</p><h2>私人放映室</h2><p className="ticket-name">{D.name}</p><p>{D.education[0][1]} · {D.education[0][2]}</p><p>{D.email}</p><button className="ink-button" onClick={()=>print('ticket')}><Printer size={16}/>打印 / 导出 PDF</button></div><div className="ticket-stub"><span>观影编号</span><strong>{serial}</strong><i/></div></div>
 }
 
 
@@ -738,7 +736,7 @@ function ObjectGallery({selection,open,copy,print,serial,play}) {
   if(type==='contact'||type==='ticket')cards=[
     {title:'邮箱',label:'联系',body:D.email,content:<><a href={'mailto:'+D.email}>{D.email}</a><button className="ink-button" onClick={()=>copy(D.email)}><Copy size={16}/>复制邮箱</button></>},
     {title:'电话',label:'联系',body:D.phone,content:<><a href={'tel:'+D.phone}>{D.phone}</a><button className="ink-button" onClick={()=>copy(D.phone)}><Copy size={16}/>复制电话</button></>},
-    {title:'完整简历',label:'打印与保存',body:D.focus,content:<Resume copy={copy} print={print} contact={open} read={open}/>},
+    {title:'完整简历',label:'打印与保存',body:'教育经历、实习与实践、个人技能',content:<Resume copy={copy} print={print} contact={open} read={open}/>},
     {title:'VIP 观影券',label:'打印与保存',body:'领取带有专属观影编号的简历摘要',content:<TicketBody serial={serial} print={print}/>}
   ]
 
