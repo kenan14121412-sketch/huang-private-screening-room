@@ -21,29 +21,59 @@ const RESUME_DATA = {
   email: '2501210927@stu.pku.edu.cn',
   phone: '15389089498',
   wechatQr: '',
-  focus: '现代文学与批评理论 · 小说创作 · 数字叙事',
-  statement: '我在北京大学研究中国当代文学，也写小说、改编短剧。我关注叙事中的声音、停顿和视角，也尝试把阅读经验转化为可以观看、选择和参与的作品。从文本细读到网页交互，我关心同一个问题：读者在什么时候听见一个人，又在什么时候错过了他？',
+  focus: '模型策略产品经理实习生 · 情感智能方向',
+  availability: '2028 届 · 可立即到岗 · 可实习 6 个月',
+  statement: [
+    '第一次认真思考“人能否与 AI 建立真实的情感连接”，是在看完电影《Her》之后。打动我的是她在对话里恰到好处的停顿、会犹豫、会追问，甚至在彼此靠近的过程中拥有自己的生长轨迹。能接住人微妙心绪、有分寸也有温度才是机器真正让人产生信赖与依恋的原因。在实习中，我也会看到用户并不喜欢永远顺从的“情绪满足机器”。作为北京大学中国当代文学在读硕士，我长期始终着迷于人与人之间那些藏在潜台词、留白与语气里的瞬间。',
+    '后来深度体验猫箱、Zeta 等产品时，这种感受变得愈发具体。在猫箱里，声音与即时回应带来很轻盈的陪伴感，深夜随口说一句近况就能得到回应，让人短暂卸下防备；在 Zeta 里，高自由度的剧情共创与角色张力则让我看到，当对话拥有“故事感”时，情感连接会被成倍放大。但也正是在一次次长达数百轮的聊天中，我清楚地感受到当下模型最容易让人“出戏”的瞬间：角色突然忘了几天前说好的约定，在用户只想被安静听完时急着给建议，或者在情绪高潮处越界替用户做决定。那些微微失真的缝隙提醒我，情感智能的上限，其实藏在对人性幽微之处的精准体察里。',
+    '带着这份好奇，我去做 AI 角色扮演与情感陪伴产品经理实习生，尝试把这些感性直觉变成可验证的策略与标准。无论是从高付费用户的长对话里捕捉“沉浸阅读”需求、复盘点踩去治理模型代写，还是结合留存差异设计记忆机制、搭建长对话评测集，并用 Vibe Coding 与 Agent 加速验证，我都真切看到：当人类对叙事节奏、边界感与共情的理解被拆解为扎实的数据与评测标准时，角色的回应就会明显变得更自然，用户的聊天深度与留存也随之稳步提升。',
+    '面向未来，我相信情感智能不会停留在“更像人”的修辞模仿，而是会从单次聊天的情绪安抚，走向拥有长期记忆、稳定人格与生活延展感的真正共生——它既能在人脆弱时提供不越界的倾听，也能在日常里激发人的表达欲与创造力。读到贵团队“以人类世代积累的智慧、审美与真实互动的温度为源泉，将专业判断转化为极致数据与科学评测”的理念时，我感到由衷共鸣。希望能加入情感智能方向，把我作为创作者对文字与人心的敏锐感知，以及在 AI 陪伴场景中的观察与实践带进团队，一起打磨出真正让人愿意长久信赖的交互体验。',
+  ],
   education: [
     ['2025.09 至今', '北京大学 · 中国语言文学系', '中国当代文学 · 硕士研究生'],
-    ['2022.09–2025.09', '北京大学 · 中国语言文学系', '汉语言文学 · 本科。相关课程：影片精读、中国当代电影史、中国现代文学史、中国当代文学史等。'],
-    ['', '北京大学 · 艺术学院', '文化产业管理。相关课程：中国电影史、文化产业导论、跨文化艺术传播学、信息技术与文化产业等。'],
-    ['2021.09–2025.09', '北京大学 · 国家发展研究院', '经济学双学位。相关课程：财务会计、财报分析、行为经济学、中级微观经济学、数字金融等。'],
+    ['2021.09–2025.09', '北京大学 · 中国语言文学系', '汉语言文学与经济学 · 双学位'],
   ],
-  honors: '国家奖学金、北京大学三好学生、北京大学二等奖学金、北京大学社会工作奖等。',
-  experience: [
-    ['竖屏视频制作与拉片 · 教育口播', '使用剪映、Remotion 制作竖屏内容，按口播字幕时间码编排动效、重点卡片和画面切换，复核图文是否遮挡人脸、是否与口播同步，输出成片。拆解约 4 分钟的竖屏口播视频，按时间码记录构图、剪点、字幕与插图变化，输出复剪方案，标出应保留的停顿及字幕重对齐的位置，并列明手势衔接、AI 镜头口型、手部形变及角色一致性等检查项。'],
-    ['影视叙事与跨文化传播 · 课程研究', '比较《阿甘正传》《小丑》等 5 部美国电影的人物动机与情感线索。以《漫长的季节》为例拆解多线悬疑、镜头转场和音乐叙事。以《在远方》《黑神话：悟空》为例，结合受访者反馈分析文化元素的接受差异，在课程论文中提出分众传播思路。'],
-  ],
+  honors: '国家奖学金、北京大学三好学生、北京大学二等奖学金、冯燊均奖学金、北京大学社会工作奖',
   roles: [
-    ['元石科技', '针对 AI 角色扮演类产品进行文风规范与本地化。对照日文小说原文与中日双语场景，整理文风提示词，明确对白比例、接话节奏、情绪推进和角色边界。编写同场景对照示例，供生成角色扮演对话时参照。'],
-    ['北京大学艺术与商业研究中心', '撰写北京大学与泡泡玛特联合活动展览策划与方案，提出相关的营销渠道；进行桌游开发相关调研与测评；策划 ArtInsight 大师课安排。'],
-    ['北京大学出版社', '参与文学、艺术学、教育学等书稿审读与校对，检查用词、语义衔接和前后一致性，按编辑要求修订。'],
+    {
+      company: '元石科技', date: '2026.09–2026.12',
+      role: '产品经理实习生 · AI 角色扮演与情感陪伴',
+      summary: '围绕付费用户的续聊率、聊天深度与长期留存，优化角色主动回应、情绪表达和记忆策略。',
+      results: [
+        ['人均每日聊天量', '+11%'],
+        ['聊天时长中位数', '+10.2%'],
+        ['活跃用户次日留存率', '63.9% → 67.4%', '提升 3.5 个百分点'],
+      ],
+      cases: [
+        ['一键续写与沉浸阅读', '复盘付费用户对话，归纳出五类用户画像。在 110 名高付费用户的样本中，续写占比从前 5 轮的 3.0% 上升至 200 轮后的 9.6%。部分用户想暂时放下共创，跟着故事读下去。我推动 Continue 一键续写功能进入灰度内测，保留随时接手的入口。内测用户续聊率与人均轮次均有提升。'],
+        ['区分主动续聊与被迫纠错', '复核点踩内容后发现，36.6% 的负反馈源于模型替用户说话或行动，用户追加的纠错消息也会虚增聊天轮次。我按当轮意图重写提示词，让模型从其他角色的反应写起。设计 A/B 实验与盲评规则，衡量承接设定、推进剧情且不替用户做决定的回复占比，辅看 24 小时主动续写和重复纠错。'],
+        ['AI 角色朋友圈', '为承接角色卡剧情结束后的互动，主导朋友圈内测策略与原型验证。根据角色设定、用户身份与近期对话设计日常动态、离线回访和首帖回应，按轮次和最近互动时间安排角色发帖与评论，限制每日频次。用 Vibe Coding 制作原型，连同 PRD 交付开发。'],
+        ['分层记忆与长对话评测', '分析 8,522 段会话，集中深聊组与广泛探索组最常聊角色的轮次占比中位数分别为 66.5% 和 6.2%。据此分开衡量单角色回访与平台留存。复玩时保留角色口吻，让用户选择是否延续关系，长期陪伴则恢复上次场景与未完成的约定。从 12 个模拟场景各取 4 个阶段，构建 48 组配对测试（96 题），标注证据和判分标准，检验偏好记忆与倾听能力。'],
+        ['日区角色文风与 Agent 技能', '拆解日式恋爱轻喜剧的叙事风格和对话节奏，设计文风预设，明确角色接话、情绪推进与留白停顿，参与线上 A/B 实验。将样文分析、规则提炼与对照整理为可复用的 Agent 技能，并配套示例。'],
+      ],
+    },
+    {
+      company: '北京大学出版社', role: '编辑实习生',
+      summary: '审校教育学、政治学、文学和艺术学书稿，推敲用词与语义衔接，核对前后表述的一致性。',
+    },
+    {
+      company: '北京大学艺术与商业研究中心', date: '2023.05–2023.09',
+      role: '文化项目策划与内容研究实习生',
+      summary: '撰写北京大学与泡泡玛特的联合展览策划案，提出推广渠道建议，参与桌游调研测评和大师课策划。',
+    },
   ],
   practice: [
-    ['2021–2022', '北京大学艺术学院学术部 · 部长 / 校团委学术科创部 · 学术委员', '策划校学术交流节艺术展，负责海报制作、人员统筹，参与人流量超 300 人；协助校挑战杯活动推进，负责收集汇总信息，并定期在公众号平台发布；参与策划学院新年晚会活动。'],
-    ['2021–2022', '北京大学国家发展研究院学生会实践部 · 干事', '参与策划联合参访泡泡玛特、腾讯等活动。'],
+    ['文学创作', '创作《回响》《雪线》《沉默无声》等小说，以及散文与诗歌。'],
+    ['互动叙事', '制作校园求职题材的分支叙事网页游戏《未名·秋招季》，围绕简历准备、岗位投递与去向选择设计多线剧情。'],
+    ['组织协作', '担任艺术学院学术部部长、校团委学术科创部学术委员，统筹校学术交流节艺术展，吸引逾 300 人次参与。'],
   ],
-  skills: ['IELTS 7.0 · 大学英语六级 580。', '剪映、Remotion、Gemini、DeepSeek。'],
+  skills: [
+    ['用户研究与模型策略', '从长对话、点踩与留存差异中识别需求，设计角色记忆、主动回应和对话边界。'],
+    ['模型评测', '设计 A/B 实验、配对测试和盲评规则，标注对话证据与判分标准，区分有效续聊和重复纠错。'],
+    ['AI 与 Agent', '熟悉主流大模型的文风与交互差异，用 Agent 和 Vibe Coding 分析会话、构建评测集、制作交互原型。'],
+    ['文本与叙事', '从文学细读、小说创作与书稿审校出发，拆解人物口吻、叙事节奏与情绪推进，设计角色文风预设。'],
+    ['英语', '雅思 7.0 · 大学英语六级 580 分'],
+  ],
   projects: [
     { title:"文学死了吗", type:"文学口播", art:"cinema", video:`${import.meta.env.BASE_URL}literature.mp4`, body:"黄柏泓 · 文学口播作品", url:"" },
     { title:'未名·秋招季', type:'选择驱动网页游戏', art:'autumn', stack:'React · TypeScript · Vite · 分支叙事', body:'在燕园度过十二周秋招。配置简历、投递岗位，在文学初心和就业现实之间做出自己的选择。', preview:`${import.meta.env.BASE_URL}frame-autumn.png`, url:'https://kenan14121412-sketch.github.io/weiming-autumn-site/' },
@@ -290,18 +320,151 @@ function Room({project,index,open,change,lit}) {
   </div>
 }
 
+function WorkHistory() {
+  return <div className="work-history">
+    {D.roles.map(job => <section className="work-entry" key={job.company}>
+      <header>
+        <h3>{job.company}</h3>
+        {job.date && <span>{job.date}</span>}
+      </header>
+      <p className="job-role">{job.role}</p>
+      <p>{job.summary}</p>
+      {job.results && <dl className="work-results">
+        {job.results.map(([name, value, note]) => <div key={name}>
+          <dt>{name}</dt>
+          <dd>{value}{note && <small>{note}</small>}</dd>
+        </div>)}
+      </dl>}
+      {job.cases?.map(([title, body]) => <div className="work-case" key={title}>
+        <h4>{title}</h4>
+        <p>{body}</p>
+      </div>)}
+    </section>)}
+  </div>
+}
+
+function ProfileList({items}) {
+  return <dl className="profile-list">
+    {items.map(([label, description]) => <div key={label}>
+      <dt>{label}</dt><dd>{description}</dd>
+    </div>)}
+  </dl>
+}
+
 function Resume({copy,print,contact,read}) {
-  return <article className="resume">
-    <header className="resume-head"><div><p>个人简历</p><h1>{D.name}</h1><p>{D.focus}</p><div className="resume-contacts"><a href={'mailto:'+D.email}>{D.email}</a><a href={'tel:'+D.phone}>{D.phone}</a></div></div>
-    <div className="resume-actions"><button onClick={()=>copy(D.email+' / '+D.phone)}><Copy size={16}/>复制联系方式</button><button onClick={()=>print('resume')}><Printer size={16}/>打印 / 导出 PDF</button><button onClick={()=>contact('contact')}>联系我 <ArrowUpRight size={15}/></button></div></header>
-    <section><h2>教育经历</h2>{D.education.map(([date,title,desc])=><div className="cv-row" key={title}><h3>{title}<small>{date}</small></h3><p>{desc}</p></div>)}</section>
-    <section><h2>荣誉奖励</h2><p>{D.honors}</p></section>
-    <section><h2>其他经历</h2>{D.experience.map(([title,desc])=><div className="cv-row" key={title}><h3>{title}</h3><p>{desc}</p></div>)}</section>
-    <section><h2>实习经历</h2>{D.roles.map(([title,desc])=><div className="cv-row" key={title}><h3>{title}</h3><p>{desc}</p></div>)}</section>
-    <section><h2>实践经历</h2>{D.practice.map(([date,title,desc])=><div className="cv-row" key={title}><h3>{title}<small>{date}</small></h3><p>{desc}</p></div>)}</section>
-    <section><h2>语言与工具</h2>{D.skills.map(t=><p key={t}>{t}</p>)}</section>
-    <section className="resume-actions"><h2>文学作品</h2><div className="resume-links">{D.novels.map((n,i)=><button key={n.title} onClick={()=>read('novel',i)}>{n.title} <ArrowUpRight size={14}/></button>)}</div></section>
+  return <article className="resume profile-resume">
+    <header className="resume-head">
+      <div>
+        <h1>{D.name}</h1>
+        <p className="career-focus">{D.focus}</p>
+        <p className="availability">{D.availability}</p>
+        <div className="resume-contacts">
+          <a href={'mailto:'+D.email}>{D.email}</a><a href={'tel:'+D.phone}>{D.phone}</a>
+        </div>
+      </div>
+      <div className="resume-actions">
+        <button onClick={()=>copy(D.email+' / '+D.phone)}><Copy size={16}/>复制联系方式</button>
+        <button onClick={()=>print('resume')}><Printer size={16}/>打印 / 导出 PDF</button>
+        <button onClick={()=>contact('contact')}>联系我</button>
+      </div>
+    </header>
+    <details className="cv-letter">
+      <summary>个人陈述</summary>
+      <Desk/>
+    </details>
+    <section><h2>教育经历</h2>
+      {D.education.map(([date, title, desc]) => <div className="cv-row" key={date}>
+        <h3>{title}<small>{date}</small></h3><p>{desc}</p>
+      </div>)}
+      <p className="cv-honors"><strong>荣誉奖励</strong>{D.honors}</p>
+    </section>
+    <section><h2>实习经历</h2><WorkHistory/></section>
+    <section><h2>创作与实践</h2><ProfileList items={D.practice}/></section>
+    <section><h2>个人技能</h2><ProfileList items={D.skills}/></section>
+    <section className="resume-actions"><h2>文学作品</h2>
+      <div className="resume-links">{D.novels.map((n,i)=><button key={n.title} onClick={()=>read('novel',i)}>{n.title} <BookOpen size={14}/></button>)}</div>
+    </section>
   </article>
+}
+
+function Desk({play}) {
+  const lead = D.statement[0].split('。')[0] + '。'
+  const [count, setCount] = useState(() => play && !stopMotion() ? 0 : lead.length)
+  useEffect(() => {
+    if (count >= lead.length) return
+    const timer = setTimeout(() => {
+      if (count % 4 === 0) play?.('key')
+      setCount(count + 1)
+    }, 25)
+    return () => clearTimeout(timer)
+  }, [count, lead.length, play])
+  return <div className="personal-letter">
+    <p>
+      <span className="letter-lead">
+        {lead.slice(0,count)}<span className="letter-pending">{lead.slice(count)}</span>
+      </span>
+      {D.statement[0].slice(lead.length)}
+    </p>
+    {D.statement.slice(1).map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+  </div>
+}
+
+const profileCards = [
+  {title:'个人陈述', english:'Statement', caption:'从《Her》谈起，人与 AI 如何建立情感连接？'},
+  {title:'实习与实践', english:'Experience', caption:'AI 角色扮演、情感陪伴与长对话评测'},
+  {title:'个人技能', english:'Skills', caption:'模型策略、Agent、叙事与语言能力'},
+]
+
+function ProfileGallery({play}) {
+  const [detail, setDetail] = useState(null)
+  const [selected, setSelected] = useState(1)
+  const root = useRef(null)
+  const firstMount = useRef(true)
+  useEffect(() => {
+    if (firstMount.current) {
+      firstMount.current = false
+      return
+    }
+    const dialog = root.current.closest('dialog')
+    dialog.scrollTop = 0
+    const target = detail === null ? root.current.querySelectorAll('.profile-cover')[selected] : root.current.querySelector('h3')
+    target?.focus({preventScroll:true})
+  }, [detail, selected])
+  function show(i) {
+    setSelected(i)
+    setDetail(i)
+    play('paper')
+  }
+  return <div ref={root} className="profile-gallery">
+    {detail === null ? <FanGallery label="关于我" items={profileCards} initial={selected} renderItem={(card,i) =>
+      <button className={'profile-cover still-'+i} aria-label={card.title} onClick={()=>show(i)}>
+        <span className="cover-still" aria-hidden="true"/>
+        <span className="profile-legend">
+          <em lang="en">{card.english}</em>
+          <strong>{card.title}</strong>
+          <span>{card.caption}</span>
+        </span>
+      </button>
+    }/> : <article className={'profile-detail still-'+detail} key={detail}>
+      <nav className="profile-nav" aria-label="关于我栏目">
+        <button onClick={()=>setDetail(null)}><ChevronLeft size={16}/>返回封面</button>
+        {profileCards.map((item,i)=><button key={item.title} aria-current={i===detail?'page':undefined} onClick={()=>show(i)}>{item.title}</button>)}
+      </nav>
+      <div className="profile-spread">
+        <header>
+          <span className="cover-still" aria-hidden="true"/>
+          <em lang="en">{profileCards[detail].english}</em>
+          <h3 tabIndex={-1}>{profileCards[detail].title}</h3>
+          <p>{D.name} · 北京大学中文系</p>
+        </header>
+        <div className="profile-body">
+          {detail===0 && <Desk play={play}/>}
+          {detail===1 && <><WorkHistory/><h3 className="practice-title">创作与实践</h3><ProfileList items={D.practice}/></>}
+          {detail===2 && <ProfileList items={D.skills}/>}
+        </div>
+      </div>
+    </article>}
+  </div>
 }
 
 function Poster({poster,play}) {
@@ -337,23 +500,6 @@ function ProjectDetails({project,reel,change,close}) {
       <div className="reel-actions"><button onClick={()=>change(-1)} aria-label="上一卷胶片"><ArrowLeft size={17}/></button><span>{reel+1} / {D.projects.length}</span><button onClick={()=>change(1)} aria-label="下一卷胶片"><ArrowRight size={17}/></button></div>
     </div>
   </>
-}
-
-function Desk({play}) {
-  const [count,setCount]=useState(0)
-  const playRef=useRef(play)
-  playRef.current=play
-  useEffect(()=>{
-    if(stopMotion()){setCount(D.statement.length);return}
-    const timer=setInterval(()=>setCount(c=>{
-      const next=Math.min(c+1,D.statement.length)
-      if(next===D.statement.length)clearInterval(timer)
-      return next
-    }),27)
-    return ()=>clearInterval(timer)
-  },[])
-  useEffect(()=>{if(count>0 && count<D.statement.length && count%3===0 && !stopMotion())playRef.current('key')},[count])
-  return <div className="typed"><p aria-hidden="true">{D.statement.slice(0,count)}<span className="cursor"/></p><p className="sr-only">{D.statement}</p>{count<D.statement.length&&<button className="text-button" onClick={()=>setCount(D.statement.length)}>显示全文</button>}</div>
 }
 
 function TicketBody({serial,print}) {
@@ -586,22 +732,13 @@ function ObjectGallery({selection,open,copy,print,serial,play}) {
   const {type,index=0}=selection
   let cards=[]
   if(type==='project')cards=D.projects.map((p,i)=>({title:p.title,label:p.type,body:p.body,visual:<ProjectFrame project={p}/>,action:()=>open('project',i)}))
-  if(type==='archive')cards=[
-    {title:'教育经历',label:'履历',body:'北京大学 · 中国语言文学系',content:<div className="timeline">{D.education.map(([d,t,b])=><section key={t}><small>{d}</small><h3>{t}</h3><p>{b}</p></section>)}</div>},
-    {title:'学术研究',label:'现代文学与批评理论',body:D.paper.title,content:<><h3>{D.paper.title}</h3><p className="rubric">选题提要 · 展示草稿</p><p>{D.paper.abstract}</p>{D.paper.map.map(t=><p key={t}>{t}</p>)}</>},
-    {title:'实习与协作',label:'经历',body:'出版社书稿审读与校对、学术活动组织',content:<>{D.roles.map(([t,b])=><section key={t}><h3>{t}</h3><p>{b}</p></section>)}</>}
-  ]
+  if(type==='desk')return <ProfileGallery play={play}/>
   if(type==='book')cards=D.books.map(([t,a,b])=>({title:t,label:a,body:b,content:<><h3>{t}</h3><p>{b}</p></>}))
-  if(type==='desk')cards=[
-    {title:'个人陈述',label:'关于我',body:'文学研究、小说创作与数字叙事',content:<Desk play={play}/>},
-    {title:'项目与实践',label:'创作经历',body:'短剧、竖屏视频、AI 角色对话与影视叙事',content:<>{D.experience.map(([t,b])=><section key={t}><h3>{t}</h3><p>{b}</p></section>)}</>},
-    {title:'语言与工具',label:'能力',body:'语言能力与创作工具',content:<>{D.skills.map(t=><p key={t}>{t}</p>)}</>}
-  ]
   if(type==='posters')cards=D.posters.map((p,i)=>({title:p[0],label:p[1],body:p[2],visual:<Art kind={p[4]}/>,action:()=>open('posters',i+1)}))
   if(type==='contact'||type==='ticket')cards=[
     {title:'邮箱',label:'联系',body:D.email,content:<><a href={'mailto:'+D.email}>{D.email}</a><button className="ink-button" onClick={()=>copy(D.email)}><Copy size={16}/>复制邮箱</button></>},
     {title:'电话',label:'联系',body:D.phone,content:<><a href={'tel:'+D.phone}>{D.phone}</a><button className="ink-button" onClick={()=>copy(D.phone)}><Copy size={16}/>复制电话</button></>},
-    {title:'完整简历',label:'打印与保存',body:'教育、项目、经历、语言与工具',content:<Resume copy={copy} print={print} contact={open} read={open}/>},
+    {title:'完整简历',label:'打印与保存',body:D.focus,content:<Resume copy={copy} print={print} contact={open} read={open}/>},
     {title:'VIP 观影券',label:'打印与保存',body:'领取带有专属观影编号的简历摘要',content:<TicketBody serial={serial} print={print}/>}
   ]
 
@@ -640,10 +777,10 @@ function Entrance({done}) {
 }
 
 function App() {
-  const [entering,setEntering]=useState(()=>!stopMotion())
-  const [lit,setLit]=useState(false)
+  const [entering,setEntering]=useState(()=>!stopMotion() && !['#about','#resume'].includes(location.hash))
+  const [lit,setLit]=useState(()=>location.hash==='#resume')
   const [reel,setReel]=useState(0)
-  const [modal,setModal]=useState(null)
+  const [modal,setModal]=useState(()=>location.hash==='#about' ? {type:'gallery',index:{type:'desk'}} : null)
   const [toast,setToast]=useState('')
   const [clap,setClap]=useState(false)
   const [printMode,setPrintMode]=useState('resume')
@@ -697,6 +834,11 @@ function App() {
     }catch{setToast('复制失败，可以直接选中联系方式复制')}
     toastTimer.current=setTimeout(()=>setToast(''),2700)
   }
+  useEffect(() => {
+    const hash = modal?.index?.type === 'desk' ? '#about' : lit ? '#resume' : ''
+    if (location.hash !== hash) history.replaceState(null, '', location.pathname + location.search + hash)
+  }, [lit, modal])
+
   function switchLight(next) {
     setLit(next)
     window.scrollTo({top:0,behavior:'instant'})
@@ -717,7 +859,7 @@ function App() {
   return <div className={'app '+(lit?'lit ':'')+(clap?'clapping':'')}>
     {entering&&<Entrance done={()=>setEntering(false)}/>}
     <header className="topbar"><a className="brand" href="#top" onClick={()=>switchLight(false)}><span className="brand-icon"><Film size={20}/></span><span className="brand-name">私人放映室<small>Private <em>Screening.</em></small></span></a>
-      <div className="controls flex items-center"><button onClick={sound.toggle} aria-pressed={sound.enabled} aria-label={sound.enabled?'关闭环境音':'开启环境音'}>{sound.enabled?<Volume2 size={17}/>:<Radio size={17}/>}<span>{sound.enabled?'环境音开':'环境音关'}</span></button><button className="light-switch" onClick={()=>switchLight(!lit)} aria-pressed={lit}>{lit?<Moon size={17}/>:<Sun size={17}/>}<span>{lit?'返回放映室':'阅览简历'}</span></button></div>
+      <div className="controls flex items-center"><button onClick={sound.toggle} aria-pressed={sound.enabled} aria-label={sound.enabled?'关闭环境音':'开启环境音'}>{sound.enabled?<Volume2 size={17}/>:<Radio size={17}/>}<span>{sound.enabled?'环境音开':'环境音关'}</span></button><button className="about-shortcut" onClick={()=>explore('desk')}>关于我</button><button className="light-switch" onClick={()=>switchLight(!lit)} aria-pressed={lit}>{lit?<Moon size={17}/>:<Sun size={17}/>}<span>{lit?'返回放映室':'阅览简历'}</span></button></div>
     </header>
     <main id="top">
       <div hidden={lit} inert={lit||undefined} className="screening">
@@ -727,11 +869,11 @@ function App() {
       </div>
       {lit&&<div className="resume-view"><Resume copy={copy} print={print} contact={open} read={open}/></div>}
     </main>
-    <dialog ref={dialog} className={'modal '+(kind||'')} aria-labelledby="modal-title" onCancel={e=>{e.preventDefault();setModal(null)}} onClick={e=>{if(e.target===dialog.current){const r=e.currentTarget.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)setModal(null)}}}>
-      {active&&<><div className="modal-top"><div><p className="eyebrow">私人放映室</p><h2 id="modal-title">{modalTitle}</h2></div><button className="modal-close" onClick={()=>setModal(null)} aria-label="关闭"><X size={22}/></button></div><div className="modal-content">
+    <dialog ref={dialog} className={'modal '+(kind||'')+(modal?.index?.type==='desk'?' profile-modal':'')} aria-labelledby="modal-title" onCancel={e=>{e.preventDefault();setModal(null)}} onClick={e=>{if(e.target===dialog.current){const r=e.currentTarget.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)setModal(null)}}}>
+      {active&&<><div className="modal-top"><div><p className="eyebrow">{modal.index?.type==='desk' ? D.name + ' · 私人放映室' : '私人放映室'}</p><h2 id="modal-title">{modalTitle}</h2></div><button className="modal-close" onClick={()=>setModal(null)} aria-label="关闭"><X size={22}/></button></div><div className="modal-content">
       {kind==='gallery'&&<ObjectGallery key={modal.index.type} selection={modal.index} open={open} copy={copy} print={print} serial={serial} play={sound.play}/>}
       {kind==='project'&&<><button className="back-collection" onClick={()=>explore('project')}><ArrowLeft size={16}/>返回数字项目</button><ProjectDetails key={project.title} project={project} reel={reel} change={change} close={()=>setModal(null)}/></>}
-      {kind==='archive'&&<div className="loan-card"><h3>教育经历</h3><ol className="timeline">{D.education.map(([date,title,desc])=><li key={title}><small>{date}</small><h4>{title}</h4><p>{desc}</p></li>)}</ol><h3>学术专题</h3><h4>{D.paper.title}</h4><p className="rubric">选题提要 · 展示草稿</p><p>{D.paper.abstract}</p><ol className="argument">{D.paper.map.map(t=><li key={t}>{t}</li>)}</ol><h3>书架批注</h3><div className="tabs">{D.books.map((b,i)=><button key={b[0]} onClick={()=>open('book',i)}>{b[0]}</button>)}</div></div>}
+      {kind==='archive'&&<div className="loan-card"><h3>教育经历</h3><ol className="timeline">{D.education.map(([date,title,desc])=><li key={date}><small>{date}</small><h4>{title}</h4><p>{desc}</p></li>)}</ol><h3>学术专题</h3><h4>{D.paper.title}</h4><p className="rubric">选题提要 · 展示草稿</p><p>{D.paper.abstract}</p><ol className="argument">{D.paper.map.map(t=><li key={t}>{t}</li>)}</ol><h3>书架批注</h3><div className="tabs">{D.books.map((b,i)=><button key={b[0]} onClick={()=>open('book',i)}>{b[0]}</button>)}</div></div>}
       {kind==='book'&&<><p className="rubric">{book[1]} · 阅读批注</p><p>{book[2]}</p><button className="text-button" onClick={()=>open('archive')}><ArrowLeft size={16}/>返回学术档案</button></>}
       {kind==='desk'&&<Desk play={sound.play}/>}
       {kind==='posters'&&(modal.index===0?<div className="posters-grid">{D.posters.map(p=><Poster key={p[0]} poster={p} play={sound.play}/>)}</div>:<div className="poster-selected"><Poster key={modal.index} poster={D.posters[modal.index-1]} play={sound.play}/><button className="text-button" onClick={()=>explore('posters')}><ArrowLeft size={16}/>查看全部海报</button></div>)}
